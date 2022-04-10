@@ -13,9 +13,24 @@ Headless are humanoid creatures without a head nor neck. Despite this seemingly 
 * Daylight: Yes
 * Weapons: None
 * Spawns: Anywhere
-
+* Special Behaviours:
+  * Informs other mobs (Headless, Ettins, Gazers) of players position when they see a player or hurt by player.
 
 ### Ghoul
+Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
+* Spawn Number: 1
+* Speed: zombie + 50%
+* Hearts: zombie (20)
+* Damage: zombie
+* Despawn: Yes
+* Daylight: Burns. Will seek shelter
+* Weapons: None
+* Spawns: Anywhere
+* Special Behaviors: 
+  * Attacks farm animals (cows, pigs, chickens, sheep, horses) and picks up meat. 
+  * Heals self if has meat. 
+  * Drops inventory on death. 
+  * Can open doors.
 
 ### Troll
 
@@ -25,3 +40,15 @@ Headless are humanoid creatures without a head nor neck. Despite this seemingly 
 
 ### Boulder
 The only mob out of the set not inspired by Ultima. It was my daughter's idea.
+* Spawn Number: 1
+* Speed: player
+* Hearts: zombie (20)
+* Damage: 0
+* Despawn: No
+* Daylight: No. Will hibernate in daylight.
+* Weapons: None
+* Spawns: Low light below sea-level.
+* Special Behaviors:
+  * Will follow player if fed Glow Lichen.
+  * Will emit light if fed Glow Lichen.
+  * Will hibernate is not fed on timely schedule.
