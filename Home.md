@@ -4,27 +4,9 @@ A mod that adds a classical set of mobs to your Minecraft world. The main influe
 ## Mobs
 ### Headless
 
-<style>
-	.left {
-		float: left; 
-		margin: 5px;
-	 }
-	.desc {
-		text-align: justify;
-		height: 128px;
-	}
-	
-</style>
-<div>
-	<div class="left">
-	<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/headless-plaque2.png" width="128px">
-	</div>
-	<p class="desc">
-	</br>
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/headless-plaque2.png" width="128px">
+
 Headless are humanoid creatures without a head nor neck. Despite this seemingly handicap, Headless have an acute sense of perception, being able to track players further than Zombies and also inform their brethren and other mobs (Ettins & Gazers) of your presence when they see you. Given their larger groups and communication skills, Headless can easily overwhelm you.
-	</p>
-</div>
-<div style="clear:both"></div>
 
 * Spawn Number: 1-5
 * Speed: zombie +20%
