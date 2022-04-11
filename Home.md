@@ -3,8 +3,29 @@ A mod that adds a classical set of mobs to your Minecraft world. The main influe
 
 ## Mobs
 ### Headless
-![](https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/headless-plaque.png)
+
+<style>
+	.left {
+		float: left; 
+		margin: 5px;
+	 }
+	.desc {
+		text-align: justify;
+		height: 128px;
+	}
+	
+</style>
+<div>
+	<div class="left">
+	<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/headless-plaque2.png" width="128px">
+	</div>
+	<p class="desc">
+	</br>
 Headless are humanoid creatures without a head nor neck. Despite this seemingly handicap, Headless have an acute sense of perception, being able to track players further than Zombies and also inform their brethren and other mobs (Ettins & Gazers) of your presence when they see you. Given their larger groups and communication skills, Headless can easily overwhelm you.
+	</p>
+</div>
+<div style="clear:both"></div>
+
 * Spawn Number: 1-5
 * Speed: zombie +20%
 * Hearts: zombie +20%
@@ -15,6 +36,8 @@ Headless are humanoid creatures without a head nor neck. Despite this seemingly 
 * Spawns: Anywhere
 * Special Behaviours:
   * Informs other mobs (Headless, Ettins, Gazers) of players position when they see a player or hurt by player.
+</ul>
+</div>
 
 ### Ghoul
 Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
