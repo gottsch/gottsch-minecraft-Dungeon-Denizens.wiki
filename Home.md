@@ -44,6 +44,9 @@ Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to
 ### Gazer
 
 ### Boulder
+
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/boulder-plaque.png" width="128px">
+
 The only mob out of the set not inspired by Ultima. It was my daughter's idea.
 * Spawn Number: 1
 * Speed: player
