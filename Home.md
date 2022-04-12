@@ -58,5 +58,4 @@ The only mob out of the set not inspired by Ultima. It was my daughter's idea.
 * Spawns: Low light below sea-level or in mountains.
 * Special Behaviors:
   * Will follow player if fed Glow Lichen.
-  * Will emit light if fed Glow Lichen.
-  * Will hibernate is not fed on timely schedule.
+  * Will hibernate is not fed on timely schedule or in daylight.
