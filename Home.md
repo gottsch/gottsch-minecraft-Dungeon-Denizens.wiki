@@ -49,13 +49,13 @@ Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to
 
 The only mob out of the set not inspired by Ultima. It was my daughter's idea.
 * Spawn Number: 1
-* Speed: player
+* Speed: zombie + 1
 * Hearts: zombie (20)
 * Damage: 0
 * Despawn: No
 * Daylight: No. Will hibernate in daylight.
 * Weapons: None
-* Spawns: Low light below sea-level.
+* Spawns: Low light below sea-level or in mountains.
 * Special Behaviors:
   * Will follow player if fed Glow Lichen.
   * Will emit light if fed Glow Lichen.
