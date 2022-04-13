@@ -43,6 +43,21 @@ Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to
 
 ### Gazer
 
+### Shadow
+
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/shadow-plaque-dark.png" width="128px">
+
+* Spawn Number: 1-2
+* Speed: creeper
+* Hearts: zombie (20)
+* Damage: zombie - 1 (2)
+* Despawn: Yes
+* Daylight: Burns. Will seek shelter.
+* Weapons: Shadow Sword?
+* Spawns: Below sea-level and in the Nether
+* Special Behaviors: 
+  * TBD
+  
 ### Boulder
 
 <img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/boulder-plaque.png" width="128px">
