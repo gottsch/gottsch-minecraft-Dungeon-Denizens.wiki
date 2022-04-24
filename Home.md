@@ -6,26 +6,27 @@ A mod that adds a classical set of mobs to your Minecraft world. The main influe
 
 <img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/headless-plaque2.png" width="128px">
 
-Headless are humanoid creatures without a head nor neck. Despite this seemingly handicap, Headless have an acute sense of perception, being able to track players further than Zombies and also inform their brethren and other mobs (Ettins & Gazers) of your presence when they see you. Given their larger groups and communication skills, Headless can easily overwhelm you.
+Headless are humanoid creatures without a head nor neck. Despite this seemingly handicap, Headless have an acute sense of perception, being able to track players further than Zombies and also inform their brethren and other mobs (Orcs & Gazers) of your presence when they see you. Given their larger groups and communication skills, Headless can easily overwhelm you.
 
-* Spawn Number: 1-5
+* Spawn Number: 1-3
 * Speed: zombie +20%
-* Hearts: zombie +20%
+* HP: zombie +20%
 * Damage/Strength: zombie +20%
-* Despawn: No
+* Despawn: Yes
 * Daylight: Yes
 * Weapons: None
 * Spawns: Anywhere
 * Special Behaviours:
-  * Informs other mobs (Headless, Ettins, Gazers) of players position when they see a player or hurt by player.
+  * Informs other mobs (Headless, Orcs, Gazers) of players position when they see a player or hurt by player.
+  * Avoids creepers.
 </ul>
 </div>
 
 ### Ghoul
-Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
+Ghouls are the smarter cousins of Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
 * Spawn Number: 1
 * Speed: zombie + 50%
-* Hearts: zombie (20)
+* HP: zombie (20)
 * Damage: zombie
 * Despawn: Yes
 * Daylight: Burns. Will seek shelter
@@ -36,6 +37,9 @@ Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to
   * Heals self if has meat. 
   * Drops inventory on death. 
   * Can open doors.
+  * Afraid of boulders.
+
+### Orc
 
 ### Troll
 
@@ -47,16 +51,43 @@ Ghouls are the smarter cousins to Zombies. Though they are undead, they crave to
 
 <img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/shadow-plaque-dark.png" width="128px">
 
+Shadows are the incorporeal remenants of long dead warriors. They barely exist in this world, rendering most weapons useless against them. Only gold and weapons from their own realm can do any real damage against these creatures. As they are shadows or the living, they fear sunlight and will burn. Caution should be taken as they can wield magic.
+
 * Spawn Number: 1-2
 * Speed: creeper
-* Hearts: zombie (20)
+* HP: zombie (20)
 * Damage: zombie - 1 (2)
 * Despawn: Yes
 * Daylight: Burns. Will seek shelter.
 * Weapons: Shadow Sword?
 * Spawns: Below sea-level and in the Nether
 * Special Behaviors: 
-  * TBD
+  * Cause blindness or weakness they strike.
+  * Flee when hit.
+  * Powers negated by gold. (Gold helmet negates blindness if worn when struck. Gold sword negates effects of weakness).
+  * Afraid of boulders.
+  
+### Shadowlord
+
+### Daemon
+
+Daemons are fearsome foes. They are strong, tough, immune to fire and can cast powerful Fire Spout spell. Daemons rarely spawn in the Overworld, but can be summoned by other magic wielder mobs (Gazers and Shadowlords).
+
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/daemon-plaque.png" width="128px">
+
+* Spawn Number: 1
+* Speed: creeper
+* HP: 80
+* Armor/Toughness: 20/5
+* Damage: enderman (8)
+* Despawn: No
+* Daylight: Yes
+* Weapons: None
+* Spawns: Below 0 and in the Nether
+* Special Behaviors: 
+  * Casts Fire Spout spell.
+  * Immune to fire.
+  * Attacks boulders.
   
 ### Boulder
 
