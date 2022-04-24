@@ -24,6 +24,9 @@ Headless are humanoid creatures without a head nor neck. Despite this seemingly 
 
 ### Ghoul
 Ghouls are the smarter cousins of Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
+
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/ghoul-plaque.png" width="128px">
+
 * Spawn Number: 1
 * Speed: zombie + 50%
 * HP: zombie (20)
@@ -66,6 +69,7 @@ Shadows are the incorporeal remenants of long dead warriors. They barely exist i
   * Flee when hit.
   * Powers negated by gold. (Gold helmet negates blindness if worn when struck. Gold sword negates effects of weakness).
   * Afraid of boulders.
+  * Gold sword = +2 damage.
   
 ### Shadowlord
 
