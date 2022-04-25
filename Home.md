@@ -44,10 +44,6 @@ Ghouls are the smarter cousins of Zombies. Though they are undead, they crave to
 
 ### Orc
 
-### Troll
-
-### Ettin
-
 ### Gazer
 
 ### Shadow
@@ -129,3 +125,12 @@ The only mob out of the set not inspired by Ultima. It was my daughter's idea.
 * Special Behaviors:
   * Will follow player if fed Glow Lichen.
   * Will hibernate is not fed on timely schedule or in daylight.
+
+### Troll
+TBD
+
+### Ettin
+TBD
+
+### Reaper
+TBD
