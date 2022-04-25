@@ -72,6 +72,26 @@ Shadows are the incorporeal remenants of long dead warriors. They barely exist i
   * Gold sword = +2 damage.
   
 ### Shadowlord
+Shadowlords are powerful Shadows that have gained a strong presence in the physical world, though they have retained their immunities to standard weapons. Shadowlords have an Aura of Blindness about them, possess magic and can summon Shadow and Ghoul minions or even a Daemon to do their bidding.
+
+* Spawn Number: 1
+* Speed: 
+* HP: 50 ?
+* Armor: ?
+* Damage: enderman (8)
+* Despawn: No
+* Daylight: Burns. Will seek shelter.
+* Weapons: Shadow Sword?
+* Spawns: Below sea-level ( < 45) and in the Nether
+* Special Behaviors:
+  * Drains health on strike.
+  * Inflicts poison on strike.
+  * Aura of Blindness. Radius = 2 blocks.
+  * Shoots Harm spell.
+  * Summons 1-2 Shadows + a ghoul, or a Daemon (lesser chance) every 2 minutes.
+  * Powers negated by gold. (Gold helmet negates blindness if worn when struck. Gold sword negates effects of weakness).
+  * Gold sword = +2 damage.
+  * Will attack active boulders.
 
 ### Daemon
 
