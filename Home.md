@@ -19,9 +19,9 @@ Headless are humanoid creatures without a head nor neck. Despite this seemingly 
 * Special Behaviours:
   * Informs other mobs (Headless, Orcs, Gazers) of players position when they see a player or hurt by player.
   * Avoids creepers.
-</ul>
-</div>
 
+### Orc
+  
 ### Ghoul
 Ghouls are the smarter cousins of Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
 
@@ -42,10 +42,25 @@ Ghouls are the smarter cousins of Zombies. Though they are undead, they crave to
   * Can open doors.
   * Afraid of boulders.
 
-### Orc
-
 ### Gazer
 
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/gazer-plaque.png" width="128px">
+
+Gazers are strange magic-wielding creatures. They can hover above ground up to 15 blocks. They attempt to keep away from their opponents, casting weakness on them and them summoning minions to finish their foes off. If you get too close to a Gazer, they have a powerful bite.
+
+* Spawn Number: 1
+* Speed: slower, but they can hover/fly
+* HP: 18
+* Damage/Strength: bite = 2x zombie (4), magic = zombie - 1 (2)
+* Despawn: Yes
+* Daylight: Yes
+* Weapons: None
+* Spawns: Below sea-level and in the Nether
+* Special Behaviours:
+  * Casts Paralysis spell.
+  * Hovers/flies
+  * Summons 1-3 Headless and Orcs
+  
 ### Shadow
 
 <img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/shadow-plaque-dark.png" width="128px">
@@ -68,6 +83,9 @@ Shadows are the incorporeal remenants of long dead warriors. They barely exist i
   * Gold sword = +2 damage.
   
 ### Shadowlord
+
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/shadowlord-plaque.png" width="128px">
+
 Shadowlords are powerful Shadows that have gained a strong presence in the physical world, though they have retained their immunities to standard weapons. Shadowlords have an Aura of Blindness about them, possess magic and can summon Shadow and Ghoul minions or even a Daemon to do their bidding.
 
 * Spawn Number: 1
@@ -84,7 +102,7 @@ Shadowlords are powerful Shadows that have gained a strong presence in the physi
   * Inflicts poison on strike.
   * Aura of Blindness. Radius = 2 blocks.
   * Shoots Harm spell.
-  * Summons 1-2 Shadows + a ghoul, or a Daemon (lesser chance) every 2 minutes.
+  * Summons 1-2 Shadows + a Ghoul, or a Daemon (lesser chance) every 2 minutes.
   * Powers negated by gold. (Gold helmet negates blindness if worn when struck. Gold sword negates effects of weakness).
   * Gold sword = +2 damage.
   * Will attack active boulders.
