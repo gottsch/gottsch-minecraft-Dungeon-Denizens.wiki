@@ -17,7 +17,7 @@ Headless are humanoid creatures without a head nor neck. Despite this seemingly 
 * Weapons: None
 * Spawns: Anywhere
 * Special Behaviours:
-  * Informs other mobs (Headless, Orcs, Gazers) of players position when they see a player or hurt by player.
+  * Informs other mobs (Headless, Gazers) of players position when they see a player or hurt by player.
   * Avoids creepers.
 
 ### Orc
