@@ -8,7 +8,7 @@ A mod that adds a classical set of mobs to your Minecraft world. The main influe
 
 Headless are humanoid creatures without a head nor neck. Despite this seemingly handicap, Headless have an acute sense of perception, being able to track players further than Zombies and also inform their brethren and other mobs (Orcs & Gazers) of your presence when they see you. Given their larger groups and communication skills, Headless can easily overwhelm you.
 
-* Spawn Number: 1-3
+* Spawn Number: 1-2
 * Speed: zombie +20%
 * HP: zombie +20%
 * Damage/Strength: zombie +20%
@@ -21,11 +21,27 @@ Headless are humanoid creatures without a head nor neck. Despite this seemingly 
   * Avoids creepers.
 
 ### Orc
-  
+
+<img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/orc-plaque.png" width="128px">
+
+Orcs are brutal humanoid creatures who are easily aggrevated and lash out with destructive force. Orcs are known for carrying more primative weapons but will wield a sword if the opportunity arises. They also have a foundness for iron and most likely will be carrying some wherever they wander.
+
+* Spawn Number: 1-2
+* Speed: Creeper
+* HP: varies, 20 + 1-10 bonus
+* Damage: varies, 2 + 1-2.5 bonus + weapon bonus
+* Despawn: Yes
+* Daylight: Yes
+* Weapons: None, Iron Axe, Iron Sword, Club, or Spiked Club
+* Spawns: Anywhere
+* Special Behaviors:
+  * None
+
 ### Ghoul
-Ghouls are the smarter cousins of Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
 
 <img src="https://github.com/gottsch/gottsch-minecraft-Dungeon-Denizens/wiki/images/ghoul-plaque.png" width="128px">
+
+Ghouls are the smarter cousins of Zombies. Though they are undead, they crave to feast on the living. Ghouls will attack any farm animals. They can pick up meat, including rotten flesh, and heal themselves. Ghouls are hurt by sunlight, but it does not burn them as long as Zombies. Seeking shelter from Ghouls can be tricky as they can open doors.
 
 * Spawn Number: 1
 * Speed: zombie + 50%
